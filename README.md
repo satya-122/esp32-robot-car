@@ -4,6 +4,21 @@ Drive a four-wheel robot from a phone browser or by tilting a wearable controlle
 
 [Car firmware](Firmware/Car_Controller/Car_Controller.ino) · [Glove firmware](Firmware/Gesture_Controller/Gesture_Controller.ino) · [Wiring](Hardware/Wiring.md) · [Test results](Testing/Results.md) · [Project synopsis](Documentation/Synopsis.pdf)
 
+## Prototype
+
+| 4WD robot car | Gesture controller |
+|:---:|:---:|
+| [![Top view of the four-wheel chassis with the ultrasonic sensor at the front](Images/robot-car.webp)](Images/robot-car.webp) | [![ESP32 and upright motion sensor on a breadboard](Images/gesture-controller.webp)](Images/gesture-controller.webp) |
+| The front sensor measures clearance before the car moves forward. | The upright sensor measures hand tilt for steering and speed control. |
+
+### Browser controls
+
+[![Wi-Fi mode showing a clear path at 43.9 cm, direction buttons, horn and speed slider set to 125](Images/web-controls.webp)](Images/web-controls.webp)
+
+The dashboard shows **PATH CLEAR** at 43.9 cm in this example. The slider is set to 125 PWM counts.
+
+## System architecture
+
 ![System architecture with glove, browser, vehicle controller and motor driver](Hardware/Architecture.png)
 
 ## How it works
