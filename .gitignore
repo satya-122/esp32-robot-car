@@ -1,0 +1,7 @@
+LocalConfig.h
+*.bin
+*.elf
+*.map
+build/
+.DS_Store
+Thumbs.db

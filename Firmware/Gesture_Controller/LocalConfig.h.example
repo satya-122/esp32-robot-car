@@ -1,0 +1,4 @@
+#pragma once
+// Make a private copy as LocalConfig.h. Remove this error after setting the value.
+#error Set the car access point MAC, then delete this line.
+uint8_t carMAC[6] = {0x02,0x00,0x00,0x00,0x00,0x02};
