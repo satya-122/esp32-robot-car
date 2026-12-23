@@ -1,0 +1,5 @@
+#pragma once
+// Make a private copy as LocalConfig.h. Remove this error after setting both values.
+#error Set a unique AP password and the glove station MAC, then delete this line.
+const char* password = "REPLACE_WITH_PRIVATE_PASSWORD";
+const uint8_t gloveMAC[6] = {0x02,0x00,0x00,0x00,0x00,0x01};
